@@ -1,3 +1,8 @@
+[![Tests](https://github.com/openvax/typechecks/actions/workflows/tests.yml/badge.svg?branch=master)](https://github.com/openvax/typechecks/actions/workflows/tests.yml)
+[![Coverage Status](https://coveralls.io/repos/github/openvax/typechecks/badge.svg?branch=master&service=github)](https://coveralls.io/github/openvax/typechecks?branch=master)
+[![Documentation](https://github.com/openvax/typechecks/actions/workflows/documentation.yml/badge.svg?branch=master)](https://openvax.github.io/typechecks/)
+[![PyPI](https://img.shields.io/pypi/v/typechecks.svg)](https://pypi.org/project/typechecks/)
+
 # typechecks
 
 Check Python values at runtime and raise named errors when arguments have the
